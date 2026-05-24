@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../style.css">
+    <title>Имперский Досье - Warhammer 40k</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☩ Имперское Досье ☩</h1>
+            <p>На службе Императора</p>
+        </header>
+
+        <div class="main-layout" id="mainContent">
+    <!-- ЛЕВАЯ КОЛОНКА -->
+    <div class="left-column">
+        <!-- Общее -->
+        <div class="block" id="generalBlock">
+            <div class="block-title" id="characterName">☩ Общая информация ☩</div>
+            <div class="general-info" id="generalInfo"></div>
+        </div>
+
+        <!-- Умения -->
+        <div class="block" id="skillsBlock">
+            <div class="block-title">☩ Умения ☩</div>
+            <div class="skill-list" id="skills"></div>
+        </div>
+
+        <!-- Малые психосилы -->
+        <div class="block" id="minorPsychicBlock">
+            <div class="block-title">☩ Малые психосилы ☩</div>
+            <div class="psychic-powers" id="minorPsychic"></div>
+        </div>
+
+        <!-- Психосилы -->
+        <div class="block" id="psychicBlock">
+            <div class="block-title">☩ Психосилы ☩</div>
+            <div class="psychic-powers" id="psychic"></div>
+        </div>
+    </div>
+
+    <!-- СРЕДНЯЯ КОЛОНКА - СЛОТЫ -->
+    <div class="center-column">
+        
+        <!-- Характеристики -->
+        <div class="block" id="characteristicsBlock">
+            <div class="block-title">☩ Характеристики ☩</div>
+            <div class="characteristics-grid" id="characteristics"></div>
+        </div>
+
+        <!-- Таланты -->
+        <div class="block" id="talentsBlock">
+            <div class="block-title">☩ Таланты ☩</div>
+            <div class="talent-list" id="talents"></div>
+        </div>
+    </div>
+
+    <!-- ПРАВАЯ КОЛОНКА -->
+    <div class="right-column">
+
+        <div class="block character-slots">
+            <div class="block-title">☩ Экипировка ☩</div>
+            <div class="slot-container" id="characterSlots">
+                <div class="slot" data-slot="голова">
+                    <span class="slot-label">Голова</span>
+                </div>
+                <div class="slot" data-slot="лс1">
+                    <span class="slot-label">ЛС1</span>
+                </div>
+                <div class="slot" data-slot="пс1">
+                    <span class="slot-label">ПС1</span>
+                </div>
+                
+                <div class="slot" data-slot="левая рука">
+                    <span class="slot-label">Л. Рука</span>
+                </div>
+                <div class="slot" data-slot="торс">
+                    <span class="slot-label">Торс</span>
+                </div>
+                <div class="slot" data-slot="правая рука">
+                    <span class="slot-label">П. Рука</span>
+                </div>
+                
+                <div class="slot" data-slot="лс2">
+                    <span class="slot-label">ЛС2</span>
+                </div>
+                <div class="slot" data-slot="ноги">
+                    <span class="slot-label">Ноги</span>
+                </div>
+                <div class="slot" data-slot="пс2">
+                    <span class="slot-label">ПС2</span>
+                </div>
+                
+                <div class="slot" data-slot="лс3">
+                    <span class="slot-label">ЛС3</span>
+                </div>
+                <div class="slot" data-slot="стопы">
+                    <span class="slot-label">Стопы</span>
+                </div>
+                <div class="slot" data-slot="пс3">
+                    <span class="slot-label">ПС3</span>
+                </div>
+            </div>
+        </div>
+
+                <!-- Оружие -->
+        <div class="block" id="weaponsBlock">
+            <div class="block-title">☩ Арсенал ☩</div>
+            <div class="item-grid" id="weapons"></div>
+        </div>
+
+        <!-- Броня -->
+        <div class="block" id="armorBlock">
+            <div class="block-title">☩ Доспехи ☩</div>
+            <div class="item-grid" id="armor"></div>
+        </div>
+
+        <!-- Вещи -->
+        <div class="block" id="itemsBlock">
+            <div class="block-title">☩ Снаряжение ☩</div>
+            <div class="item-grid" id="items"></div>
+        </div>
+
+        <!-- Заметки -->
+        <div class="block" id="notesBlock">
+            <div class="block-title">☩ Заметки ☩</div>
+            <div class="notes-content" id="notes"></div>
+        </div>
+    </div>
+</div>
+
+    <!-- МОДАЛЬНОЕ ОКНО -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="../../../database.js"></script>
+    <script src="../../../script.js"></script>
+    <script src="char.js"></script>
+</body>
+</html>

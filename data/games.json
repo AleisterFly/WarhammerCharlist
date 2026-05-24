@@ -1,0 +1,13 @@
+[
+  {
+    "id": "vestnik",
+    "name": "Вестник Катастроф",
+    "description": "Темные тайны Империума",
+    "image": "/assets/games/vestnik/game_img.png",
+    "characters": [
+      "nora_kvazaris",
+      "lucas_fold",
+      "augustus_grace"
+    ]
+  }
+]

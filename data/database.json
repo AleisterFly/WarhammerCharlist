@@ -1,0 +1,199 @@
+{
+  "skills": [
+    {
+      "name": "Speak Language (Ship Dialect)",
+      "image": "/assets/skills/img_speak.png",
+      "description": "Знание диалектов космических кораблей"
+    },
+    {
+      "name": "Navigation (Stellar)",
+      "image": "/assets/skills/img_nav.png",
+      "description": "Навигация среди звёздных маршрутов"
+    },
+    {
+      "name": "Forbidden Lore (Warp)",
+      "image": "/assets/skills/img_warp.png",
+      "description": "Познания о варпе и его сущностях"
+    },
+    {
+      "name": "Dodge +20",
+      "image": "/assets/skills/img_dodge.png",
+      "description": "Повышенная реакция и способность уклоняться от атак"
+    },
+    {
+      "id": "bditelnost",
+      "name": "Бдительность",
+      "image": "",
+      "description": "Тест DB описание"
+    },
+    {
+      "id": "bditelnost_10",
+      "name": "Бдительность+10",
+      "image": "",
+      "description": ""
+    }
+  ],
+  "talents": [
+    {
+      "name": "Void Accustomed",
+      "image": "/uploads/1776566132590-x8muiz.jpg",
+      "description": "Нет штрафов в невесомости"
+    },
+    {
+      "name": "Charmed",
+      "image": "/assets/talents/img_charm.png",
+      "description": "Шанс избежать эффекта на 9 при броске d10"
+    },
+    {
+      "name": "Strong Mind",
+      "image": "/assets/talents/img_mind.png",
+      "description": "+10 к тестам Силы Воли против психоэффектов"
+    },
+    {
+      "name": "Favoured by Fate",
+      "image": "/assets/talents/img_fate.png",
+      "description": "Дополнительное постоянное очко Судьбы"
+    }
+  ],
+  "minorPsychic": [
+    {
+      "name": "Аура страха",
+      "image": "/assets/small_psy/fear.png",
+      "threshold": "7",
+      "time": "Полное действие",
+      "sustain": "Да",
+      "range": "Сам",
+      "description": "Придает пользователю Рейтинг Страха 2, внушая ужас врагам."
+    },
+    {
+      "name": "Белый шум",
+      "image": "/assets/small_psy/noise.png",
+      "threshold": "8",
+      "time": "Полное действие",
+      "sustain": "Да",
+      "range": "10 м",
+      "description": "Искажает варп и сенсоры, снижая шанс обнаружения."
+    },
+    {
+      "name": "Предчувствие",
+      "image": "/assets/small_psy/img_presense.png",
+      "threshold": "6",
+      "time": "Частичное действие",
+      "sustain": "Да",
+      "range": "Сам",
+      "description": "+10 к Тестам Уклонения и Парирования."
+    },
+    {
+      "name": "Забудь меня",
+      "image": "/assets/small_psy/forget.png",
+      "threshold": "6",
+      "time": "Частичное действие",
+      "sustain": "Нет",
+      "range": "10 м",
+      "description": "Цель мгновенно забывает пользователя на короткое время."
+    }
+  ],
+  "psychic": [
+    {
+      "name": "Силовая стрела",
+      "image": "/assets/psy/arrow.png",
+      "threshold": "13",
+      "time": "Частичное действие",
+      "sustain": "Нет",
+      "range": "10м x БСВ",
+      "description": "Наносит 1d10 + БСВ ударного урона."
+    },
+    {
+      "name": "Психический клинок",
+      "image": "/assets/psy/img_blade.png",
+      "threshold": "19",
+      "time": "Частичное действие",
+      "sustain": "Да",
+      "range": "Сам",
+      "description": "Создает энергетическое оружие, наносящее мощный резаный урон."
+    },
+    {
+      "name": "Психическое сдавливание",
+      "image": "/assets/psy/img_crush.png",
+      "threshold": "17",
+      "time": "Частичное действие",
+      "sustain": "Нет",
+      "range": "10 м",
+      "description": "Давит врагов телекинетической силой, нанося урон."
+    },
+    {
+      "name": "Регенерация",
+      "image": "/assets/psy/regen.png",
+      "threshold": "23",
+      "time": "Полное действие",
+      "sustain": "Да",
+      "range": "Сам",
+      "description": "Исцеляет 1d5 ран за раунд, восстанавливает усталость."
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Лазган Инквизитора",
+      "image": "/assets/weapon/lasgun.png",
+      "range": "100",
+      "damage": "1d10+3 Э",
+      "penetration": "0",
+      "weight": "1.5",
+      "price": "75",
+      "availability": "Средняя",
+      "description": "Лёгкое, надёжное лазерное оружие"
+    },
+    {
+      "name": "Силовой меч Инквизитора",
+      "image": "/assets/weapon/img_sword.png",
+      "range": "Ближний бой",
+      "damage": "1d10+5 Э",
+      "penetration": "5",
+      "weight": "3",
+      "price": "2500",
+      "availability": "Раритет",
+      "description": "Силовое, парализующее оружие"
+    },
+    {
+      "name": "Спенсер",
+      "image": "/assets/weapon/img_spencer.png",
+      "range": "3",
+      "damage": "3к10+5У",
+      "penetration": "2",
+      "weight": "1",
+      "price": "—",
+      "availability": "Уникальное",
+      "description": "Взрывное оружие, игнорирует лёгкую броню"
+    }
+  ],
+  "armor": [
+    {
+      "name": "Ячеистый боевой плащ",
+      "image": "/assets/other/img_meshcloak.png",
+      "type": "Ячеистая",
+      "coverage": "Всё тело",
+      "ap": "4",
+      "weight": "1.5",
+      "price": "350",
+      "availability": "Раритет",
+      "description": "Лёгкая броня, защищающая всё тело"
+    }
+  ],
+  "items": [
+    {
+      "name": "Инсигния Инквизитора",
+      "image": "/uploads/1776566116755-f7cpp2.jpg",
+      "description": "Символ власти, удостоверяющий полномочия."
+    },
+    {
+      "name": "Вокс-бусина",
+      "image": "/assets/other/img_vox.png",
+      "description": "Средство связи с союзниками."
+    },
+    {
+      "name": "Фокус Варпа",
+      "image": "/assets/other/img_focus.png",
+      "description": "Усиливает восприятие имматериума (+1 Пси-рейтинг)."
+    }
+  ]
+}

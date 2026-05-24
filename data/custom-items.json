@@ -1,0 +1,30 @@
+{
+  "weapons": {
+    "ranged": [],
+    "melee": []
+  },
+  "armor": [],
+  "gear": {
+    "ammo": [],
+    "clothing": [],
+    "tools": [
+      {
+        "name": "невзрачная роба (Одежды Низкого Качества)"
+      },
+      {
+        "name": "клеймо санкционата"
+      },
+      {
+        "name": "жития Имперских святых"
+      },
+      {
+        "name": "колода карт"
+      }
+    ],
+    "substances": [],
+    "services": [],
+    "cybernetics": [],
+    "implants": [],
+    "servitors": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "augustus_grace",
+  "gameId": "vestnik",
+  "general": {
+    "name": "Августус Грейс",
+    "portrait": "/assets/games/vestnik/augustus_grace/images/char.png",
+    "profession": "Астропат",
+    "rank": "1",
+    "wounds": "10",
+    "thrones": "500",
+    "experience": "0 / 5000",
+    "insanity": "5",
+    "corruption": "3",
+    "fate": "3"
+  },
+  "characteristics": {
+    "WS": "25",
+    "BS": "30",
+    "STR": "20",
+    "TH": "35",
+    "AG": "30",
+    "INT": "55",
+    "PER": "60",
+    "WP": "70",
+    "FEL": "40",
+    "INF": "45"
+  },
+  "skills": [
+    "Dodge +20",
+    "Бдительность",
+    "Бдительность+10"
+  ],
+  "talents": [],
+  "minorPsychic": [],
+  "psychic": [],
+  "weapons": [],
+  "armor": [],
+  "items": [],
+  "slots": {},
+  "notes": "Астропат Империума, связующее звено между мирами."
+}

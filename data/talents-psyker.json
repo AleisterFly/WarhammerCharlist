@@ -1,0 +1,248 @@
+{
+  "name": "Имперский Псайкер",
+  "tiers": [
+    {
+      "name": "Санкционат",
+      "xpRange": "0-499",
+      "talents": [
+        { "name": "Химическое Оскопление", "cost": 100, "requirements": "---" },
+        { "name": "Флагеллант", "cost": 100, "requirements": "---" },
+        { "name": "Ненависть (Демоны)", "cost": 100, "requirements": "---" },
+        { "name": "Медитация", "cost": 100, "requirements": "---" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Пси-рейтинг 1", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Лаз)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Примитив)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Стаб)", "cost": 100, "requirements": "---" },
+        { "name": "Оружие Ближнего Боя (Примитив)", "cost": 100, "requirements": "---" },
+        { "name": "Быстрое Выхватывание", "cost": 100, "requirements": "---" },
+        { "name": "Непримечательный", "cost": 100, "requirements": "---" },
+        { "name": "Метательное Оружие", "cost": 100, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Неонат",
+      "xpRange": "500-999",
+      "talents": [
+        { "name": "Основное Оружие (Примитив)", "cost": 100, "requirements": "---" },
+        { "name": "Подскок", "cost": 100, "requirements": "Лов 30" },
+        { "name": "Чуткий Сон", "cost": 100, "requirements": "Вос 30" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Паранойя", "cost": 100, "requirements": "---" },
+        { "name": "Равный (Безумцы)", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Быстрая Перезарядка", "cost": 100, "requirements": "---" },
+        { "name": "Пси-рейтинг 2", "cost": 200, "requirements": "Пси-рейтинг 1" }
+      ]
+    },
+    {
+      "name": "Аспирант",
+      "xpRange": "1000-1999",
+      "talents": [
+        { "name": "Амбидекстрия", "cost": 100, "requirements": "Лов 30" },
+        { "name": "Основное Оружие (Лаз)", "cost": 100, "requirements": "---" },
+        { "name": "Основное Оружие (Стаб)", "cost": 100, "requirements": "---" },
+        { "name": "Бой Вслепую", "cost": 100, "requirements": "Вос 30" },
+        { "name": "Крепкий Орешек", "cost": 100, "requirements": "СВ 40" },
+        { "name": "Оружие Ближнего Боя (Шок)", "cost": 100, "requirements": "---" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Равный (Академики)", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Мгновенная Реакция", "cost": 100, "requirements": "Лов 40" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Савант-Милитант",
+      "xpRange": "2000-2999",
+      "talents": [
+        { "name": "Основное Оружие (Огонь)", "cost": 100, "requirements": "---" },
+        { "name": "Зачищай И Очищай", "cost": 100, "requirements": "Основное Оружие (Огонь)" },
+        { "name": "Телесная Конверсия", "cost": 100, "requirements": "Пси-рейтинг 2" },
+        { "name": "Калечащий Удар", "cost": 100, "requirements": "ББ 50" },
+        { "name": "Сокрушительный Удар", "cost": 100, "requirements": "Сил 40" },
+        { "name": "Неистовство", "cost": 100, "requirements": "---" },
+        { "name": "Трудная Мишень", "cost": 100, "requirements": "Лов 40" },
+        { "name": "Железная Челюсть", "cost": 100, "requirements": "Вын 40" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Сопротивляемость (Холод)", "cost": 100, "requirements": "---" },
+        { "name": "Сопротивляемость (Жара)", "cost": 100, "requirements": "---" },
+        { "name": "Уличный Боец", "cost": 100, "requirements": "---" },
+        { "name": "Колодец Силы", "cost": 200, "requirements": "Пси-рейтинг 2" },
+        { "name": "Пси-рейтинг 3", "cost": 200, "requirements": "Пси-рейтинг 2" },
+        { "name": "Психосила", "cost": 200, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Схолар Материум",
+      "xpRange": "2000-2999",
+      "talents": [
+        { "name": "Бинарный Диалог", "cost": 100, "requirements": "---" },
+        { "name": "Мягкое Падение", "cost": 100, "requirements": "Лов 30" },
+        { "name": "Меткий Выстрел", "cost": 100, "requirements": "Б 30" },
+        { "name": "Железная Челюсть", "cost": 100, "requirements": "Вын 40" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Равный (Астропаты)", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Спринт", "cost": 100, "requirements": "---" },
+        { "name": "Ритуал Освобождения", "cost": 100, "requirements": "Инт 30" },
+        { "name": "Колодец Силы", "cost": 200, "requirements": "Пси-рейтинг 2" },
+        { "name": "Пси-рейтинг 3", "cost": 200, "requirements": "Пси-рейтинг 2" },
+        { "name": "Психосила", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Савант-Уоррент",
+      "xpRange": "3000-5999",
+      "talents": [
+        { "name": "Основное Оружие (Болт)", "cost": 100, "requirements": "---" },
+        { "name": "Боевая Ярость", "cost": 100, "requirements": "Неистовство" },
+        { "name": "Калечащий Выстрел", "cost": 100, "requirements": "Б 40" },
+        { "name": "Меткий Выстрел", "cost": 100, "requirements": "Б 30" },
+        { "name": "Стрельба От Бедра", "cost": 100, "requirements": "Б 40, Лов 40" },
+        { "name": "Оружие Ближнего Боя (Цепное)", "cost": 100, "requirements": "---" },
+        { "name": "Ментальная Ярость", "cost": 100, "requirements": "Неистовство" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Стальные Нервы", "cost": 100, "requirements": "---" },
+        { "name": "Ритуал Освобождения", "cost": 100, "requirements": "Инт 30" },
+        { "name": "Две Руки (Баллистик)", "cost": 100, "requirements": "---" },
+        { "name": "Две Руки (Ближний Бой)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Болт)", "cost": 200, "requirements": "---" },
+        { "name": "Пистолеты (Огонь)", "cost": 200, "requirements": "---" },
+        { "name": "Психосила", "cost": 200, "requirements": "---" },
+        { "name": "Стремительная Атака", "cost": 300, "requirements": "ББ 35" }
+      ]
+    },
+    {
+      "name": "Схолар Медика",
+      "xpRange": "3000-5999",
+      "talents": [
+        { "name": "Калечащий Удар", "cost": 100, "requirements": "ББ 50" },
+        { "name": "Сокрушительный Удар", "cost": 100, "requirements": "Сил 40" },
+        { "name": "Декаданс", "cost": 100, "requirements": "Вын 30" },
+        { "name": "Пресыщенный", "cost": 100, "requirements": "СВ 30" },
+        { "name": "Мастер Хирургеон", "cost": 100, "requirements": "Медика+10" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Уличный Боец", "cost": 100, "requirements": "---" },
+        { "name": "Две Руки (Баллистик)", "cost": 100, "requirements": "---" },
+        { "name": "Две Руки (Ближний Бой)", "cost": 100, "requirements": "---" },
+        { "name": "Телесная Конверсия", "cost": 200, "requirements": "Пси-рейтинг 2" },
+        { "name": "Углубленное Изучение", "cost": 200, "requirements": "Пси-рейтинг 3" },
+        { "name": "Пси-рейтинг 4", "cost": 200, "requirements": "Пси-рейтинг 3" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Савант-Лейтенант",
+      "xpRange": "6000-7999",
+      "talents": [
+        { "name": "Яростный Натиск", "cost": 100, "requirements": "---" },
+        { "name": "Мастер Клинков", "cost": 100, "requirements": "ББ 30, Оружие Ближнего Боя (любое)" },
+        { "name": "Разоружение", "cost": 100, "requirements": "Лов 30" },
+        { "name": "Неистовый Натиск", "cost": 100, "requirements": "ББ 35" },
+        { "name": "Пресыщенный", "cost": 100, "requirements": "СВ 30" },
+        { "name": "Оружие Ближнего Боя (Силовое)", "cost": 100, "requirements": "---" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Точный Удар", "cost": 100, "requirements": "ББ 30, Верный Удар" },
+        { "name": "Сопротивляемость (Страх)", "cost": 100, "requirements": "---" },
+        { "name": "Верный Удар", "cost": 100, "requirements": "ББ 30" },
+        { "name": "Истинная Стойкость", "cost": 100, "requirements": "Вын 40" },
+        { "name": "Углубленное Изучение", "cost": 200, "requirements": "Пси-рейтинг 3" },
+        { "name": "Экзотическое Оружие (Иглопистолет)", "cost": 200, "requirements": "---" },
+        { "name": "Равный (Военные)", "cost": 200, "requirements": "Тов 30" },
+        { "name": "Пси-рейтинг 4", "cost": 200, "requirements": "Пси-рейтинг 3" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Одарённый (Дипломатия)", "cost": 300, "requirements": "Дипломатия" }
+      ]
+    },
+    {
+      "name": "Схолар Арканум",
+      "xpRange": "6000-7999",
+      "talents": [
+        { "name": "Калечащий Выстрел", "cost": 100, "requirements": "Б 40" },
+        { "name": "Дальновидность", "cost": 100, "requirements": "Инт 30" },
+        { "name": "Трудная Мишень", "cost": 100, "requirements": "Лов 40" },
+        { "name": "Мимик", "cost": 100, "requirements": "---" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Равный (Пустотники)", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Могучий Разум", "cost": 100, "requirements": "СВ 30, Сопротивл. (Психосилы)" },
+        { "name": "Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Сопротивляемость (Психосилы)", "cost": 100, "requirements": "---" },
+        { "name": "Колодец Силы", "cost": 200, "requirements": "Пси-рейтинг 2" },
+        { "name": "Углубленное Изучение", "cost": 200, "requirements": "Пси-рейтинг 3" },
+        { "name": "Благосклонность Варпа", "cost": 200, "requirements": "СВ 35" },
+        { "name": "Одарённый (Дипломатия)", "cost": 300, "requirements": "Дипломатия" }
+      ]
+    },
+    {
+      "name": "Савант-Адъюнкт",
+      "xpRange": "8000-9999",
+      "talents": [
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Колодец Силы", "cost": 200, "requirements": "Пси-рейтинг 2" },
+        { "name": "Пистолеты (Плазма)", "cost": 300, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Схолар Обскурус",
+      "xpRange": "8000-9999",
+      "talents": [
+        { "name": "Ментальная Крепость", "cost": 100, "requirements": "СВ 50, Могучий Разум" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Сопротивляемость (Страх)", "cost": 100, "requirements": "---" },
+        { "name": "Тёмная Душа", "cost": 200, "requirements": "---" },
+        { "name": "Углубленное Изучение", "cost": 200, "requirements": "Пси-рейтинг 3" },
+        { "name": "Оружие Ближнего Боя (Цепное)", "cost": 200, "requirements": "---" },
+        { "name": "Оружие Ближнего Боя (Силовое)", "cost": 200, "requirements": "---" },
+        { "name": "Равный (Инквизиция)", "cost": 200, "requirements": "Тов 30" },
+        { "name": "Пси-рейтинг 5", "cost": 200, "requirements": "Пси-рейтинг 4" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Схолар Эмпирей",
+      "xpRange": "10000-14999",
+      "talents": [
+        { "name": "Аура Власти", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Броня Презрения", "cost": 100, "requirements": "СВ 40" },
+        { "name": "Углубленное Изучение", "cost": 100, "requirements": "Пси-рейтинг 3" },
+        { "name": "Бесстрашный", "cost": 100, "requirements": "---" },
+        { "name": "Логис Имплант", "cost": 100, "requirements": "---" },
+        { "name": "Мастер Оратор", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Стальные Нервы", "cost": 100, "requirements": "---" },
+        { "name": "Равный (Правительство)", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Пси-рейтинг 6", "cost": 200, "requirements": "Пси-рейтинг 5" },
+        { "name": "Хорошая Репутация (Инквизиция)", "cost": 200, "requirements": "Тов 50, Равный (Инквизиция)" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Савант-Прецептор",
+      "xpRange": "10000-14999",
+      "talents": [
+        { "name": "Аура Власти", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Броня Презрения", "cost": 100, "requirements": "СВ 40" },
+        { "name": "Бинарный Диалог", "cost": 100, "requirements": "---" },
+        { "name": "Дальновидность", "cost": 100, "requirements": "Инт 30" },
+        { "name": "Хорошая Репутация (Имперская Гвардия)", "cost": 100, "requirements": "Тов 50, Равный (Имперская Гвардия)" },
+        { "name": "К Демону В Пасть", "cost": 100, "requirements": "Железная Дисциплина" },
+        { "name": "Железная Дисциплина", "cost": 100, "requirements": "СВ 30, Командование" },
+        { "name": "Литания Ненависти", "cost": 100, "requirements": "Ненависть (любая)" },
+        { "name": "Ментальная Крепость", "cost": 100, "requirements": "СВ 50, Могучий Разум" },
+        { "name": "Малая Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Равный (Правительство)", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Психосила", "cost": 100, "requirements": "---" },
+        { "name": "Могучий Разум", "cost": 100, "requirements": "СВ 30, Сопротивл. (Психосилы)" },
+        { "name": "Абсолютная Память", "cost": 100, "requirements": "Инт 30" },
+        { "name": "Углубленное Изучение", "cost": 200, "requirements": "Пси-рейтинг 3" },
+        { "name": "Благосклонность Варпа", "cost": 200, "requirements": "СВ 35" },
+        { "name": "Пистолеты (Мельта)", "cost": 200, "requirements": "---" },
+        { "name": "Пси-рейтинг 5", "cost": 200, "requirements": "Пси-рейтинг 4" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    }
+  ]
+}

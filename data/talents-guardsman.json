@@ -1,0 +1,221 @@
+{
+  "name": "Гвардеец",
+  "tiers": [
+    {
+      "name": "Новобранец",
+      "xpRange": "0-499",
+      "talents": [
+        { "name": "Основное Оружие (Лаз)", "cost": 100, "requirements": "---" },
+        { "name": "Основное Оружие (Примитив)", "cost": 100, "requirements": "---" },
+        { "name": "Основное Оружие (Стаб)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Лаз)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Примитив)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Стаб)", "cost": 100, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 100, "requirements": "---" },
+        { "name": "Метательное Оружие (Примитив)", "cost": 100, "requirements": "---" },
+        { "name": "Оружие Ближнего Боя (Примитив)", "cost": 100, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Гвардеец",
+      "xpRange": "500-999",
+      "talents": [
+        { "name": "Основное Оружие (Пусковое)", "cost": 100, "requirements": "---" },
+        { "name": "Быстрое Выхватывание", "cost": 100, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 100, "requirements": "---" },
+        { "name": "Тяжёлое Оружие (Стаб)", "cost": 200, "requirements": "---" },
+        { "name": "Две Руки (Баллистик)", "cost": 200, "requirements": "Б 35, Лов 35" }
+      ]
+    },
+    {
+      "name": "Оруженосец",
+      "xpRange": "1000-1999",
+      "talents": [
+        { "name": "Основное Оружие (Огонь)", "cost": 100, "requirements": "---" },
+        { "name": "Калечащий Удар", "cost": 100, "requirements": "ББ 50" },
+        { "name": "Пистолеты (Огонь)", "cost": 100, "requirements": "---" },
+        { "name": "Быстрая Перезарядка", "cost": 100, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 100, "requirements": "---" },
+        { "name": "Амбидекстрия", "cost": 200, "requirements": "Лов 30" },
+        { "name": "Оружие Ближнего Боя (Шок)", "cost": 200, "requirements": "---" },
+        { "name": "Стремительная Атака", "cost": 200, "requirements": "ББ 35" }
+      ]
+    },
+    {
+      "name": "Сержант",
+      "xpRange": "2000-2999",
+      "talents": [
+        { "name": "Основное Оружие (Болт)", "cost": 100, "requirements": "Сил 30" },
+        { "name": "Двойной Удар", "cost": 100, "requirements": "Лов 40, Две Руки (Ближний Бой)" },
+        { "name": "Оружие Ближнего Боя (Цепное)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Болт)", "cost": 100, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 100, "requirements": "---" },
+        { "name": "Нокдаун", "cost": 100, "requirements": "---" },
+        { "name": "Сопротивляемость (Страх)", "cost": 100, "requirements": "---" },
+        { "name": "Сокрушительный Удар", "cost": 200, "requirements": "Сил 40" },
+        { "name": "Верный Удар", "cost": 200, "requirements": "ББ 30" },
+        { "name": "Двойной Выстрел", "cost": 200, "requirements": "Лов 40, Две Руки (Баллистик)" },
+        { "name": "Тяжёлое Оружие (Огонь)", "cost": 200, "requirements": "---" },
+        { "name": "Тяжёлое Оружие (Примитив)", "cost": 200, "requirements": "---" },
+        { "name": "Стрельба От Бедра", "cost": 200, "requirements": "Б 40, Лов 40" },
+        { "name": "Две Руки (Ближний Бой)", "cost": 200, "requirements": "ББ 35, Лов 35" }
+      ]
+    },
+    {
+      "name": "Ветеран",
+      "xpRange": "3000-5999",
+      "talents": [
+        { "name": "Основное Оружие (Мельта)", "cost": 100, "requirements": "---" },
+        { "name": "Основное Оружие (Плазма)", "cost": 100, "requirements": "---" },
+        { "name": "Бугрящиеся Бицепсы", "cost": 100, "requirements": "Сил 45" },
+        { "name": "Искусный Стрелок", "cost": 100, "requirements": "Б 30, Основное Оружие (любые два)" },
+        { "name": "Крепкий Орешек", "cost": 100, "requirements": "СВ 40" },
+        { "name": "Трудная Мишень", "cost": 100, "requirements": "Лов 40" },
+        { "name": "Бой Вслепую", "cost": 100, "requirements": "Вос 30" },
+        { "name": "Шаг В Сторону", "cost": 100, "requirements": "Лов 40, Уклонение" },
+        { "name": "Тяжёлое Оружие (Болт)", "cost": 100, "requirements": "---" },
+        { "name": "Тяжёлое Оружие (Лаз)", "cost": 100, "requirements": "---" },
+        { "name": "Тяжёлое Оружие (Пусковое)", "cost": 100, "requirements": "---" },
+        { "name": "Истинная Стойкость", "cost": 100, "requirements": "Вын 40" },
+        { "name": "Ненависть (одна ксено-раса)", "cost": 200, "requirements": "---" },
+        { "name": "Железная Челюсть", "cost": 200, "requirements": "Вын 40" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Десантник",
+      "xpRange": "6000-7999",
+      "talents": [
+        { "name": "Мастер Клинков", "cost": 100, "requirements": "ББ 30, Оружие Ближнего Боя (любое)" },
+        { "name": "Мастер Рукопашной", "cost": 100, "requirements": "ББ 30" },
+        { "name": "Точный Удар", "cost": 100, "requirements": "ББ 40, Верный Удар" },
+        { "name": "Неистовство", "cost": 100, "requirements": "---" },
+        { "name": "Неистовый Натиск", "cost": 100, "requirements": "ББ 35" },
+        { "name": "Подскок", "cost": 100, "requirements": "Лов 30" },
+        { "name": "Оружие Ближнего Боя (Силовое)", "cost": 100, "requirements": "---" },
+        { "name": "Плечом К Плечу", "cost": 100, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Контратака", "cost": 200, "requirements": "ББ 40" },
+        { "name": "Молниеносная Атака", "cost": 300, "requirements": "Стремительная Атака" },
+        { "name": "Одарённый (Дипломатия)", "cost": 300, "requirements": "Дипломатия" }
+      ]
+    },
+    {
+      "name": "Лейтенант",
+      "xpRange": "6000-7999",
+      "talents": [
+        { "name": "Ненависть (Мутанты)", "cost": 100, "requirements": "---" },
+        { "name": "Оружие Ближнего Боя (Силовое)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Плазма)", "cost": 200, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Одарённый (Дипломатия)", "cost": 300, "requirements": "Дипломатия" }
+      ]
+    },
+    {
+      "name": "Скаут",
+      "xpRange": "6000-7999",
+      "talents": [
+        { "name": "Меткий Выстрел", "cost": 100, "requirements": "Б 30" },
+        { "name": "Обострённые Чувства (Слух)", "cost": 200, "requirements": "---" },
+        { "name": "Обострённые Чувства (Зрение)", "cost": 200, "requirements": "---" },
+        { "name": "Обострённые Чувства (Обоняние)", "cost": 200, "requirements": "---" },
+        { "name": "Подскок", "cost": 200, "requirements": "Лов 30" },
+        { "name": "Оружие Ближнего Боя (Силовое)", "cost": 200, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Одарённый (Дипломатия)", "cost": 300, "requirements": "Дипломатия" }
+      ]
+    },
+    {
+      "name": "Гренадёр",
+      "xpRange": "8000-9999",
+      "talents": [
+        { "name": "Зачищай И Очищай", "cost": 200, "requirements": "Основное Оружие (Огонь)" },
+        { "name": "Крепкий", "cost": 200, "requirements": "Вын 40" },
+        { "name": "Тяжёлое Оружие (Мельта)", "cost": 200, "requirements": "---" },
+        { "name": "Тяжёлое Оружие (Плазма)", "cost": 200, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Одарённый (Химия)", "cost": 200, "requirements": "Химия" }
+      ]
+    },
+    {
+      "name": "Капитан",
+      "xpRange": "8000-9999",
+      "talents": [
+        { "name": "Аура Власти", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Равный (Военные)", "cost": 100, "requirements": "Тов 30" },
+        { "name": "Ненависть (Псайкеры)", "cost": 100, "requirements": "---" },
+        { "name": "Пистолеты (Мельта)", "cost": 100, "requirements": "---" },
+        { "name": "Могучий Разум", "cost": 100, "requirements": "СВ 30, Сопротивл. (Психосилы)" },
+        { "name": "Экзотическое Оружие (Веб-пистолет)", "cost": 200, "requirements": "---" },
+        { "name": "Железная Дисциплина", "cost": 200, "requirements": "СВ 30, Командование" },
+        { "name": "Стальные Нервы", "cost": 200, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Одарённый (Трёп)", "cost": 200, "requirements": "Трёп" },
+        { "name": "Одарённый (Обольщение)", "cost": 200, "requirements": "Обольщение" },
+        { "name": "Молниеносная Атака", "cost": 300, "requirements": "Стремительная Атака" },
+        { "name": "Сопротивляемость (Психосилы)", "cost": 300, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Стрелок",
+      "xpRange": "8000-9999",
+      "talents": [
+        { "name": "Сокрушительный Выстрел", "cost": 100, "requirements": "Б 40" },
+        { "name": "Молниеносные Рефлексы", "cost": 200, "requirements": "---" },
+        { "name": "Меткий Стрелок", "cost": 200, "requirements": "Б 35" },
+        { "name": "Снайпер", "cost": 200, "requirements": "Б 40, Меткий Выстрел" },
+        { "name": "Крепкое Телосложение", "cost": 200, "requirements": "---" },
+        { "name": "Одарённый (Слежка)", "cost": 200, "requirements": "Слежка" }
+      ]
+    },
+    {
+      "name": "Штурмовик",
+      "xpRange": "10000-14999",
+      "talents": [
+        { "name": "Яростный Натиск", "cost": 100, "requirements": "---" },
+        { "name": "Боевая Ярость", "cost": 100, "requirements": "Неистовство" },
+        { "name": "Экзотическое Оружие (Веб-пистолет)", "cost": 200, "requirements": "---" },
+        { "name": "Экзотическое Оружие (Веббер)", "cost": 200, "requirements": "---" },
+        { "name": "Бесстрашный", "cost": 200, "requirements": "---" },
+        { "name": "Исступленная Вера", "cost": 200, "requirements": "---" },
+        { "name": "Отразить Стрелу", "cost": 200, "requirements": "Лов 50" },
+        { "name": "Пистолеты (Пусковое)", "cost": 200, "requirements": "---" },
+        { "name": "Пистолеты (Мельта)", "cost": 200, "requirements": "---" },
+        { "name": "Пистолеты (Плазма)", "cost": 200, "requirements": "---" },
+        { "name": "Крепкое Телосложение", "cost": 300, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Командор",
+      "xpRange": "10000-14999",
+      "talents": [
+        { "name": "Хорошая Репутация (Имперская Гвардия)", "cost": 100, "requirements": "Тов 50, Равный (Имперская Гвардия)" },
+        { "name": "Неистовство", "cost": 100, "requirements": "---" },
+        { "name": "Ненависть (один любой культ)", "cost": 100, "requirements": "---" },
+        { "name": "Одарённый (Обман)", "cost": 100, "requirements": "Обман" },
+        { "name": "Абсолютная Память", "cost": 100, "requirements": "Инт 30" },
+        { "name": "Неколебимая Вера", "cost": 100, "requirements": "---" },
+        { "name": "Равный (Инквизиция)", "cost": 200, "requirements": "Тов 30" },
+        { "name": "К Демону В Пасть", "cost": 200, "requirements": "Железная Дисциплина" },
+        { "name": "Подскок", "cost": 200, "requirements": "Лов 30" },
+        { "name": "Литания Ненависти", "cost": 200, "requirements": "Ненависть (любая)" },
+        { "name": "Мастер Оратор", "cost": 200, "requirements": "Тов 30" },
+        { "name": "Крепкое Телосложение", "cost": 300, "requirements": "---" }
+      ]
+    },
+    {
+      "name": "Снайпер",
+      "xpRange": "10000-14999",
+      "talents": [
+        { "name": "Одарённый (Маскировка)", "cost": 100, "requirements": "Маскировка" },
+        { "name": "Одарённый (Выслеживание)", "cost": 100, "requirements": "Выслеживание" },
+        { "name": "Пистолеты (Мельта)", "cost": 200, "requirements": "---" },
+        { "name": "Пистолеты (Плазма)", "cost": 200, "requirements": "---" },
+        { "name": "Калечащий Выстрел", "cost": 300, "requirements": "Б 40" },
+        { "name": "Экзотическое Оружие (Игловинтовка)", "cost": 300, "requirements": "---" },
+        { "name": "Молниеносная Атака", "cost": 300, "requirements": "Стремительная Атака" },
+        { "name": "Крепкое Телосложение", "cost": 300, "requirements": "---" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровые Модули - Warhammer 40k</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Crimson+Text:wght@400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Text', serif;
+            background: #0a0a0a url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23050505"/><path d="M50 0L60 40L100 50L60 60L50 100L40 60L0 50L40 40Z" fill="%23111" opacity="0.1"/></svg>');
+            background-attachment: fixed;
+            color: #d4af37;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(180deg, #1a0f0f 0%, #0d0606 100%);
+            border: 3px solid #8b0000;
+            border-radius: 10px;
+            padding: 40px;
+            margin-bottom: 50px;
+            text-align: center;
+            box-shadow: 0 0 40px rgba(139, 0, 0, 0.5), inset 0 0 60px rgba(0, 0, 0, 0.8);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '☩';
+            position: absolute;
+            font-size: 250px;
+            color: #8b0000;
+            opacity: 0.1;
+            top: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 56px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            color: #d4af37;
+            text-shadow: 0 0 20px #d4af37, 0 0 40px #8b0000;
+            position: relative;
+            z-index: 1;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 22px;
+            color: #999;
+            letter-spacing: 4px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 50px;
+            padding: 40px 0;
+        }
+
+        .game-card {
+            background: linear-gradient(135deg, #1a1410 0%, #0f0a08 100%);
+            border: 3px solid #4a3520;
+            border-radius: 12px;
+            padding: 30px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-align: center;
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.8);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .game-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+        }
+
+        .game-card:hover {
+            border-color: #d4af37;
+            transform: translateY(-15px);
+            box-shadow: 0 12px 50px rgba(212, 175, 55, 0.6);
+        }
+
+        .game-image {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+            border: 4px solid #d4af37;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+        }
+
+        .game-title {
+            font-family: 'Cinzel', serif;
+            font-size: 32px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #d4af37;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+            margin-bottom: 10px;
+        }
+
+        .game-description {
+            font-size: 16px;
+            color: #999;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☩ ИГРОВЫЕ МОДУЛИ ☩</h1>
+            <p>Выберите игровую кампанию</p>
+        </header>
+
+        <div class="games-grid">
+            <!-- Вестник Катастроф -->
+            <a href="games/vestnik/chars.html" style="text-decoration: none; color: inherit;">
+                <div class="game-card">
+                    <img src="games/vestnik/game_img.png" 
+                         alt="Вестник Катастроф" 
+                         class="game-image"
+                         onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22><rect fill=%22%23222%22 width=%22400%22 height=%22400%22/><text x=%2250%%22 y=%2250%%22 font-size=%2230%22 fill=%22%23d4af37%22 text-anchor=%22middle%22 dy=%22.3em%22>Вестник Катастроф</text></svg>'">
+                    <div class="game-title">Вестник Катастроф</div>
+                    <div class="game-description">Темные тайны Империума</div>
+                </div>
+            </a>
+
+            <!-- Пробуждение -->
+            <a href="games/awake/chars.html" style="text-decoration: none; color: inherit;">
+                <div class="game-card">
+                    <img src="games/awake/game_img.png" 
+                         alt="Пробуждение" 
+                         class="game-image"
+                         onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22><rect fill=%22%23222%22 width=%22400%22 height=%22400%22/><text x=%2250%%22 y=%2250%%22 font-size=%2230%22 fill=%22%23d4af37%22 text-anchor=%22middle%22 dy=%22.3em%22>Пробуждение</text></svg>'">
+                    <div class="game-title">Пробуждение</div>
+                    <div class="game-description">Забытые силы пробуждаются</div>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

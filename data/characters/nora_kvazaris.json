@@ -1,0 +1,72 @@
+{
+  "id": "nora_kvazaris",
+  "gameId": "vestnik",
+  "general": {
+    "name": "Нора Квазарис",
+    "portrait": "/assets/games/vestnik/nora_kvazaris/images/char.png",
+    "profession": "Имперский Псайкер",
+    "rank": "9",
+    "wounds": "21",
+    "thrones": "22753",
+    "experience": "460 / 17320",
+    "insanity": "33",
+    "corruption": "32",
+    "fate": "2",
+    "currentWounds": "13"
+  },
+  "characteristics": {
+    "WS": "43",
+    "BS": "44",
+    "STR": "23",
+    "TH": "52",
+    "AG": "45",
+    "INT": "57",
+    "PER": "69",
+    "WP": "62",
+    "FEL": "43",
+    "INF": "67"
+  },
+  "skills": [
+    "Speak Language (Ship Dialect)",
+    "Navigation (Stellar)",
+    "Forbidden Lore (Warp)",
+    "Dodge +20"
+  ],
+  "talents": [
+    "Void Accustomed",
+    "Charmed",
+    "Strong Mind",
+    "Favoured by Fate"
+  ],
+  "minorPsychic": [
+    "Аура страха",
+    "Белый шум",
+    "Предчувствие",
+    "Забудь меня"
+  ],
+  "psychic": [
+    "Психический клинок",
+    "Психическое сдавливание",
+    "Регенерация"
+  ],
+  "weapons": [
+    "Лазган Инквизитора",
+    "Силовой меч Инквизитора",
+    "Спенсер"
+  ],
+  "armor": [
+    "Ячеистый боевой плащ"
+  ],
+  "items": [
+    "Инсигния Инквизитора",
+    "Вокс-бусина",
+    "Фокус Варпа"
+  ],
+  "slots": {
+    "левая рука": {
+      "type": "weapons",
+      "name": "Лазган Инквизитора"
+    }
+  },
+  "notes": "Косморождённая, закалённая пустотой, Нора сочетает решимость Инквизитора с силой варпа. Её разум отмечен Безумием, но Вера удерживает её на грани. Квиларк — постоянный спутник и усилитель её психических способностей."
+}
